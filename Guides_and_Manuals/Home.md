@@ -54,7 +54,7 @@ This is A.I.M.'s primary architectural breakthrough, and it's what most memory f
 
 **The AI industry assumes memory management requires an LLM.** A.I.M. doesn't. The Tier 1 Harvester uses pure, deterministic Python — no LLM, no API calls, zero tokens — to strip raw terminal JSON noise down to a clean "Signal Skeleton," reducing token weight by up to 85% before an LLM ever touches the data.
 
-*   **Empirical Proof (The Noise Filter):** When processing the raw, successful [`matrix_pro.json`](https://github.com/BrianV1981/aim-wiki/blob/master/benchmarks/raw_logs/matrix_pro.json) benchmark log, the native [`scripts/extract_signal.py`](https://github.com/BrianV1981/aim/blob/main/scripts/extract_signal.py) script reduced the file from **269,537 characters (264 KB)** of chaotic JSON down to a pristine **56,325 characters (56 KB)** of human-readable Markdown. That is a **79.1% reduction** in context weight, executed in milliseconds, for exactly $0.00.
+*   **Empirical Proof (The Noise Filter):** When processing the raw, successful [`matrix_pro.json`](https://github.com/BrianV1981/aim-knowledge/blob/main/benchmarks/raw_logs/matrix_pro.json) benchmark log, the native [`scripts/extract_signal.py`](https://github.com/BrianV1981/aim/blob/main/scripts/extract_signal.py) script reduced the file from **269,537 characters (264 KB)** of chaotic JSON down to a pristine **56,325 characters (56 KB)** of human-readable Markdown. That is a **79.1% reduction** in context weight, executed in milliseconds, for exactly $0.00.
 
 Background scripts (`failsafe_context_snapshot.py`) silently index data, capture checkpoints, and scrub secrets. The AI doesn't think about any of this, just like you don't think about breathing.
 

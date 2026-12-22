@@ -13,8 +13,8 @@
 ## Raw Evidence (Verifiable Session Logs)
 The raw JSON session logs (tracking every keystroke, bash command, and compiler error) are committed to this repository for independent verification:
 
-📄 **[A.I.M. + Gemini Session Log](https://github.com/BrianV1981/aim-wiki/blob/master/benchmarks/render_benchmark/aim_session.json)**  
-📄 **[Vanilla Gemini Session Log](https://github.com/BrianV1981/aim-wiki/blob/master/benchmarks/render_benchmark/vanilla_session.json)**
+📄 **[A.I.M. + Gemini Session Log](https://github.com/BrianV1981/aim-knowledge/blob/main/benchmarks/render_benchmark/aim_session.json)**  
+📄 **[Vanilla Gemini Session Log](https://github.com/BrianV1981/aim-knowledge/blob/main/benchmarks/render_benchmark/vanilla_session.json)**
 
 ---
 
